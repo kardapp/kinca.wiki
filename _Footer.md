@@ -8,4 +8,5 @@ Deltagare: Katarina, Henrik, Joakim, Robert, Martin, Erik, Eva-Lena
 
 ## Övrigt: 
 Katarina tar ett internt möte innan projektmötet för att speca ner vilka punkter K behöver hantera internt
+
 Nästa möte den 22 feb kl 14-15.30
