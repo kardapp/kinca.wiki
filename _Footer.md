@@ -8,17 +8,17 @@ Deltagare: Katarina, Henrik, Joakim, Robert, Martin, Erik, Eva-Lena
   * Sub Item B
 
 1 Del 2: Utveckla arketyper och templates samt granskningsformulär
- - Scope informatik tas fram på separat möte
+  * Scope informatik tas fram på separat möte
 2 Del 2: Hur ska INCA använda data på sin sida – informationsbehov
 * Ta fram en lista som K kan se över – för att se vad som kan hanteras. Finns idag en bild av detta hos INCA.
 * Del 3: Lagra och hämta ut data i regional CDR hos Region Stockholm
-** Även hämta ut data från cytodos
+  * Även hämta ut data från cytodos
 * Del 2: Uttag av patientgrupper/kohorter & variabellista/informationsbehov - efter vad som efterfrågas.
-* *Kohortvillkor för denna studie?
+  * Kohortvillkor för denna studie?
 * Del 2: Behandlingsindikation/diagnos/kur – hjälpdata från TakeCare behöver definieras och skickas med till kvalitetsregister för att underlätta tolkning av data
 * Del 5: Integration mellan Region Stockholm och INCA med uppsatt felhantering
 * Validering av data (regelbaserad+manuell)
-* *Formulär m.m. för att kvalitetssäkra (personal kan validera innan de skickar över data till INCA). 
+  * Formulär m.m. för att kvalitetssäkra (personal kan validera innan de skickar över data till INCA). 
 * *Del 5: Ska data skickas direkt eller regelbundet?
 * *Ta fram arbetssätt för kvalitetssäkring av modeller och projektarbete i openEHR. 
 * Piloten ska produktionssättas – Förvaltningsläggning. 
