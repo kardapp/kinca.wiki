@@ -1,6 +1,12 @@
 # Anteckningar delprojektmöte 5 - 2023-02-02
 Deltagare: Katarina, Henrik, Joakim, Robert, Martin, Erik, Eva-Lena 
 ## Projektscope - övergripande
+* Item 1
+* Item 2
+* Item 3
+  * Sub Item A
+  * Sub Item B
+
 1 Del 2: Utveckla arketyper och templates samt granskningsformulär
  - Scope informatik tas fram på separat möte
 2 Del 2: Hur ska INCA använda data på sin sida – informationsbehov
