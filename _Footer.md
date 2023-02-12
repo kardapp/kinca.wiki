@@ -2,7 +2,7 @@
 Deltagare: Katarina, Henrik, Joakim, Robert, Martin, Erik, Eva-Lena 
 ## Projektscope - övergripande
 * Del 2: Utveckla arketyper och templates samt granskningsformulär
-    *Scope informatik tas fram på separat möte
+** Scope informatik tas fram på separat möte
 * Del 2: Hur ska INCA använda data på sin sida – informationsbehov
 **Ta fram en lista som K kan se över – för att se vad som kan hanteras. Finns idag en bild av detta hos INCA.
 * Del 3: Lagra och hämta ut data i regional CDR hos Region Stockholm
