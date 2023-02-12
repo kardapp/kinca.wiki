@@ -27,4 +27,5 @@ Erik kan presentera K:s roadmap i korthet på projektmötet på onsdag den 15/2.
   * SLA tillgänglighetsgrad, kommunikation- och eskaleringsvägar behöver sättas upp/etableras
   * Resurser/budget måste säkerställas för detta
 
+Nästa möte: Katarina planerar K:s aktiviteter på ett internt möte på måndag den 13/2 och återkommer till Eva-Lena om det är lämpligt att ha ett möte vecka 10, eller om det är bättre att ha det något senare. Hon skickar med några mötestider då hon och Erik kan medverka. 
 
