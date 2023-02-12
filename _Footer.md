@@ -1,25 +1,25 @@
 # Anteckningar delprojektmöte 5 - 2023-02-02
 Deltagare: Katarina, Henrik, Joakim, Robert, Martin, Erik, Eva-Lena 
 ## Projektscope - övergripande
-Del 2: Utveckla arketyper och templates samt granskningsformulär
-Scope informatik tas fram på separat möte
-Del 2: Hur ska INCA använda data på sin sida – informationsbehov
-Ta fram en lista som K kan se över – för att se vad som kan hanteras. Finns idag en bild av detta hos INCA.
-Del 3: Lagra och hämta ut data i regional CDR hos Region Stockholm
-Även hämta ut data från cytodos
-Del 2: Uttag av patientgrupper/kohorter & variabellista/informationsbehov - efter vad som efterfrågas.
-Kohortvillkor för denna studie?
-Del 2: Behandlingsindikation/diagnos/kur – hjälpdata från TakeCare behöver definieras och skickas med till kvalitetsregister för att underlätta tolkning av data
-Del 5: Integration mellan Region Stockholm och INCA med uppsatt felhantering
-Validering av data (regelbaserad+manuell)
-Formulär m.m. för att kvalitetssäkra (personal kan validera innan de skickar över data till INCA). 
-Del 5: Ska data skickas direkt eller regelbundet?
-Ta fram arbetssätt för kvalitetssäkring av modeller och projektarbete i openEHR. 
-Piloten ska produktionssättas – Förvaltningsläggning. 
-SLA tillgänglighetsgrad, kommunikation- och eskaleringsvägar behöver sättas upp/etableras
-Generellt/del 3: Juridik, compliance, PDL, … kan ta tid. Täcks detta av befintliga avtal. 
-Resurser/budget måste säkerställas för detta – ingen plan lagd till årets slut
-Del 4: Tillgängliggöra data i RCL, diagnosregister och i IPÖ
+* Del 2: Utveckla arketyper och templates samt granskningsformulär
+* * Scope informatik tas fram på separat möte
+* Del 2: Hur ska INCA använda data på sin sida – informationsbehov
+* Ta fram en lista som K kan se över – för att se vad som kan hanteras. Finns idag en bild av detta hos INCA.
+* Del 3: Lagra och hämta ut data i regional CDR hos Region Stockholm
+* Även hämta ut data från cytodos
+* Del 2: Uttag av patientgrupper/kohorter & variabellista/informationsbehov - efter vad som efterfrågas.
+* Kohortvillkor för denna studie?
+* Del 2: Behandlingsindikation/diagnos/kur – hjälpdata från TakeCare behöver definieras och skickas med till kvalitetsregister för att underlätta tolkning av data
+* Del 5: Integration mellan Region Stockholm och INCA med uppsatt felhantering
+* Validering av data (regelbaserad+manuell)
+* Formulär m.m. för att kvalitetssäkra (personal kan validera innan de skickar över data till INCA). 
+* Del 5: Ska data skickas direkt eller regelbundet?
+* Ta fram arbetssätt för kvalitetssäkring av modeller och projektarbete i openEHR. 
+* Piloten ska produktionssättas – Förvaltningsläggning. 
+* SLA tillgänglighetsgrad, kommunikation- och eskaleringsvägar behöver sättas upp/etableras
+* Generellt/del 3: Juridik, compliance, PDL, … kan ta tid. Täcks detta av befintliga avtal. 
+* Resurser/budget måste säkerställas för detta – ingen plan lagd till årets slut
+* Del 4: Tillgängliggöra data i RCL, diagnosregister och i IPÖ
 
 ## Scope - delprojekt 5
 Arkitekturbild från K och INCA – ta fram en så snart som möjligt som sedan kan detaljeras vid behov
