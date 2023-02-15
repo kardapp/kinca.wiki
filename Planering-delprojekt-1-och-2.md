@@ -1,4 +1,4 @@
-Deltagare Erik, Linda, Marie och Eva-Lena
+Deltagare Erik, Linda, Marie, Torbjörn och Eva-Lena
 
 Om flera regioner rapporterar motsägande opt-out-info för en patient (i varsin region-tårtbit av RVC) så bör man nog ha regler för det, t.ex. gå på datumet för patientens underskrift/begäran och använda den med senast datum som "sanning".
 
