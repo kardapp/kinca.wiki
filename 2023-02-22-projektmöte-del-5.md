@@ -15,6 +15,7 @@ Nästa möte fredagen den 17:e mars kl 8-9. Här demar Martin och Robert ett "te
 
 Övrigt: 
 Del-template för vårdenhet (+vårdgivare) finns i https://github.com/modellbibliotek/CKM-mirror/blob/master/local/pdl/Care%20unit%20v1.t.json
+
 PDL i openEHR - openEHR Clinical - Confluence (atlassian.net): https://openehr.atlassian.net/wiki/spaces/healthmod/pages/1893105737/PDL+i+openEHR
 
 
