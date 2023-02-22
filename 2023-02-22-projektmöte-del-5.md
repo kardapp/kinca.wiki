@@ -13,4 +13,9 @@ Senare: Tekniska valideringar och felhantering vid olika typer av fel, som fel v
 
 Nästa möte fredagen den 17:e mars kl 8-9. Här demar Martin och Robert ett "test-skott" (?)
 
+Övrigt: 
+Del-template för vårdenhet (+vårdgivare) finns i https://github.com/modellbibliotek/CKM-mirror/blob/master/local/pdl/Care%20unit%20v1.t.json
+PDL i openEHR - openEHR Clinical - Confluence (atlassian.net): https://openehr.atlassian.net/wiki/spaces/healthmod/pages/1893105737/PDL+i+openEHR
+
+
 ![image](https://user-images.githubusercontent.com/105930058/220667181-c7c95a6a-fcc3-412d-9f25-4c5bb099f80f.png)
